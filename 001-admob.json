@@ -6,7 +6,7 @@
   "dogal_reklam_aktif": true,
   "banner_reklami_aktif": false,
   "odullu_reklam_aktif": false,
-  "arkaplan_donus_sayisi": 2,
+  "arkaplan_donus_sayisi": 0,
   "gecis_reklam_tiklama_sayisi": 10,
   "acilis_sonrasi_gecis_tiklama_sayisi": 5,
   "test_ads": {
